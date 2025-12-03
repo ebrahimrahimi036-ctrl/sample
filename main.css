@@ -1,0 +1,432 @@
+/* ========== RESET ========== */
+* {
+    font-family: "Google Sans", sans-serif;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    height: auto;
+    width: 100%;
+}
+
+/* ========== HEADER ========== */
+.header-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    width: 100%;
+    height: 60px;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    transition: background-color 0.3s ease;
+}
+
+.main-container {
+    margin-top: 60px;
+}
+
+/* Logo */
+.header-container .logo {
+    height: 100%;
+    width: 20%;
+    display: grid;
+    place-items: center;
+}
+
+.header-container .logo img {
+    height: 50px;
+    border-radius: 50%;
+}
+
+/* Navigation */
+.header-container .navigation {
+    height: 100%;
+    width: 60%;
+}
+
+.main-navigation {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 100%;
+}
+
+.card-item {
+    background: white;
+    border-radius: 20px;
+    width: 100%;
+    height: 200px;
+    box-shadow: 5px 5px #00000069;
+    margin-left: 15px;
+}
+
+.item-container,
+.nearme-container {
+    height: 100%;
+    width: 100%;
+}
+
+.main-navigation li {
+    margin: auto;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.main-navigation li.active,
+.main-navigation li:active,
+.main-navigation li:hover {
+    opacity: 1;
+}
+
+.main-navigation a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.section-links:hover {
+    color: #e21a1a;
+    font-size: 18px;
+}
+
+/* Sign-up buttons */
+.header-container .sign-up {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20%;
+}
+
+.header-container .sign-up .btns-container {
+    display: flex;
+    gap: 10px;
+}
+
+.header-container .sign-up .btns-container button {
+    color: white;
+    background-color: transparent;
+    font-size: 14px;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    text-transform: capitalize;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.header-container .sign-up .btns-container button:last-child {
+    background-color: black;
+}
+
+/* ========== HOME SECTION ========== */
+.home-container {
+    position: relative;
+}
+
+.main-cover {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    border-radius: 1px 1px 150px 150px;
+    overflow: hidden;
+    opacity: 0.9;
+    z-index: -2;
+}
+
+.main-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Content Area */
+.content-area {
+    position: absolute;
+    text-align: center;
+    padding: 20px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 20px;
+    color: white;
+}
+
+.content-area button {
+    border: none;
+    outline: none;
+    background-color: #E76f51;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+/* ========== CARD SECTION ========== */
+.card-area {
+    position: absolute;
+    top: 75%;
+    height: 300px;
+    width: 100%;
+    display: flex;
+    padding: 100px 10px;
+    opacity: 0.9;
+    text-align: center;
+}
+
+.card-item.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.container {
+    padding: 40px;
+}
+
+/* ========== DESTINATION SECTION (placeholder) ========== */
+.destination-container {
+    width: 300px;
+    height: 300px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header-container {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px;
+    }
+
+    .header-container .logo,
+    .header-container .navigation,
+    .header-container .sign-up {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .main-navigation {
+        flex-direction: column;
+    }
+
+    .card-area {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        position: relative;
+        padding: 50px 10px;
+    }
+
+    .card-item {
+        margin: 20px 0;
+    }
+}
+
+/* ✅ اصلاح‌شده برای کارت‌ها */
+.desc-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 80px;
+    width: 100%;
+    font-size: 12px;
+    background-color: transparent;
+}
+
+.desc-cards .card {
+    height: 220px;
+    width: 160px;
+    background-color: #eeeeee;
+    border-radius: 20px;
+    box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+.desc-cards .card .card-cover {
+    height: 50%;
+    width: 100%;
+    display: grid;
+    place-items: center;
+    position: relative;
+}
+
+.desc-cards .card .card-content {
+    height: 50%;
+    width: 100%;
+}
+
+.desc-cards .card .card-cover .main-photo {
+    height: 100px;
+    width: 120px;
+    margin-left: 20px;
+    margin-top: 9px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.desc-cards .card .card-cover .main-photo img {
+    width: 110px;
+    height: 70px;
+    margin-left: 5px;
+    margin-top: 5px;
+    border-radius: 5px;
+}
+
+.desc-cards .card .card-cover .main-photo .like {
+    position: absolute;
+    height: 20px;
+    width: 30px;
+    background-color: white;
+    right: 0;
+    top: 0;
+    margin: 10px;
+    border-radius: 6px;
+    display: grid;
+    place-items: center;
+}
+
+.desc-cards .card .card-cover .main-photo .price {
+    height: 30px;
+    width: 80px;
+    background-color: white;
+    position: absolute;
+    bottom: 15px;
+    margin-left: 20px;
+    margin-top: -10px;
+    border-radius: 5px;
+    display: grid;
+    place-items: center;
+    color: #E76f51;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.card-content-area {
+    text-align: center;
+    width: 80%;
+    margin: auto;
+}
+
+.card-content-area h3 {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.card-content-area .desc {
+    font-size: 10px;
+}
+
+.card-content-area .readmore {
+    border: none;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+}
+
+.sbt-btn {
+    width: 100px;
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+    height: 30px;
+}
+
+/* Feedback Section */
+.nearme-container {
+    display: grid;
+}
+
+.get-in-touch {
+    width: 1065px;
+    height: 248px;
+    border-radius: 60px;
+    text-align: left;
+    /*margin-left: 207px;*/
+    margin-top: 110px;
+    background-image: url(IMAGES/touch-cover.jpg);
+}
+
+.child-box.cabin-area {
+    height: 10%;
+    width: 10%;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+}
+
+.feedback-area {
+    width: 449px;
+    height: 50px;
+    background-color: white;
+    margin-left: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    color: #383735;
+}
+
+.feedback-input {
+    height: 50px;
+    width: 100%;
+    background-color: red;
+    border-radius: 10px;
+    display: flex;
+    padding: 10px;
+}
+
+.feedback-input .icon {
+    height: 100%;
+    width: 10%;
+}
+
+.feedback-input .input {
+    height: 80%;
+    width: 80%;
+    background-color: red;
+}
+
+.feedback-input .submit {
+    height: 100%;
+    width: 10%;
+}
+
+.more-area{
+    margin-top: 100px;
+    background-color: black;
+
+}
+.test{
+    padding: 30px;
+    text-align: center;
+}
+.img-test{
+    width: 100px;
+}
+.adjst{
+    padding-left: 10%;
+}
+.pd-30{
+    padding: 30px;
+}
+#events{
+    height: 500px;
+}
+
+.footor{
+   height: 400px;
+    width: 400px;
+    background-color: red;
+
+}
+
